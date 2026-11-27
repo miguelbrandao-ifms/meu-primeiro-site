@@ -1,0 +1,518 @@
+/* ===== BASE ===== */
+body {
+    margin: 0;
+    background-color: #FFFFFF; /* branco */
+    color: #111111; /* preto suave */
+    font-family: Calibri, Helvetica, Arial, sans-serif;
+}
+
+/* Imagens se adaptam ao espaço sem ultrapassar o elemento pai */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Links brancos (menu, botões e rodapé ficam sobre fundo escuro/vermelho) */
+a {
+    color: #FFFFFF;
+}
+
+/* Caixa central: acompanha a tela (90%) e para de crescer em 1200px */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Faixa vermelha (usada abaixo do cabeçalho e acima do rodapé) */
+.faixa {
+    height: 6px;
+    background-color: #D71920; /* vermelho */
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    padding: 18px 0;
+    background-color: #000000; /* preto */
+    color: #FFFFFF; /* branco */
+}
+
+/* Celular: tudo em coluna */
+.cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Logo + slogan */
+.logo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-texto {
+    margin: 0;
+    font-size: 14px;
+}
+
+.logo-nome {
+    margin: 0;
+    font-size: 34px;
+}
+
+.slogan {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* Menu: vertical no celular */
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* ===== DESTAQUE PRINCIPAL ===== */
+.hero {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 0 20px 0;
+}
+
+.hero-titulo {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.75rem);
+}
+
+.vermelho {
+    color: #D71920; /* vermelho */
+}
+
+.hero-frase {
+    margin: 24px 0 40px 0;
+    font-size: clamp(1.2rem, 3vw, 2rem);
+}
+
+.botao {
+    padding: 18px 32px;
+    background-color: #D71920; /* vermelho */
+    font-size: 16px;
+    border-radius: 50px;
+}
+
+/* ===== APRESENTAÇÃO ===== */
+.apresentacao {
+    padding: 20px 0;
+    color: #D71920; /* vermelho */
+    font-size: 22px;
+    text-align: center;
+}
+
+/* ===== CARDS ===== */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    background-color: #D9D9D9; /* cinza claro */
+}
+
+/* Celular: 1 card por linha */
+.card {
+    flex: 0 0 100%;
+    text-align: center;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+    padding: 30px 0;
+    background-color: #000000; /* preto */
+    color: #FFFFFF; /* branco */
+}
+
+/* Celular: tudo em coluna */
+.rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.promocao {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.selo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    border-radius: 10px;
+    height: 50px;
+    background-color: #D71920; /* vermelho */
+    font-size: 30px;
+}
+
+.promo-texto {
+    margin: 0;
+    font-size: 18px;
+}
+
+.botao-promo {
+    padding: 12px 22px;
+    border: 2px solid #D71920; /* vermelho */
+    font-size: 15px;
+    border-radius: 50px;
+}
+
+/* ===== TABLET E DESKTOP: a partir de 768px ===== */
+@media (min-width: 768px) {
+
+    .cabecalho {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .menu {
+        flex-direction: row;
+        gap: 28px;
+    }
+
+    .hero {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .hero-texto {
+        width: 45%;
+    }
+
+    .hero-imagem {
+        width: 45%;
+    }
+
+    .card {
+        flex-basis: calc(50% - 10px);
+    }
+
+    .rodape {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+/* ===== DESKTOP: a partir de 1000px ===== */
+@media (min-width: 1000px) {
+
+    .card {
+        flex-basis: calc((100% - 40px) / 3);
+    }
+}
+
+/* ===== PÁGINAS INTERNAS ===== */
+
+/* Título vermelho das páginas */
+.titulo-pagina {
+    margin: 30px 0;
+    color: #D71920; /* vermelho */
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.centralizado {
+    text-align: center;
+}
+
+/* ----- Serviços ----- */
+.lista-servicos {
+    padding: 20px 0;
+    color: #D71920; /* vermelho */
+    font-size: 18px;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* Celular: 1 por linha */
+.servico {
+    flex: 0 0 100%;
+}
+
+/* ----- Sobre nós ----- */
+.caixa-sobre {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 25px;
+    margin-bottom: 30px;
+    background-color: #D9D9D9; /* cinza claro */
+}
+
+.sobre-topo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.sobre-texto {
+    color: #D71920; /* vermelho */
+    font-size: 20px;
+    text-align: center;
+}
+
+.sobre-itens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 0 0 100%;
+}
+
+.item-img {
+    width: 110px;
+    border-radius: 10px;
+}
+
+.item-texto {
+    margin: 0;
+}
+
+/* ----- Avaliações ----- */
+.avaliacoes-topo {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-bottom: 30px;
+}
+
+.avaliacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    margin-bottom: 25px;
+    background-color: #D9D9D9; /* cinza claro */
+}
+
+.avaliacao-perfil {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.avaliacao-foto {
+    width: 75px;
+    height: 75px;
+}
+
+.avaliacao-nome {
+    margin: 0;
+}
+
+.avaliacao-texto {
+    margin: 0;
+}
+
+.estrelas {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* ----- Contato ----- */
+.contato {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 0;
+}
+
+.contato-chamada {
+    margin: 20px 0 30px 0;
+}
+
+.contato-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.contato-icone {
+    width: 50px;
+    height: 50px;
+}
+
+.contato-linha {
+    margin: 0;
+}
+
+.formulario {
+    padding: 25px;
+    background-color: #000000; /* preto */
+    color: #FFFFFF; /* branco */
+}
+
+.form-titulo {
+    margin: 0;
+    font-size: 28px;
+}
+
+.form-subtitulo {
+    margin: 5px 0 0 0;
+    font-size: 13px;
+}
+
+.campo-label {
+    margin: 20px 0 8px 0;
+}
+
+/* Formulário: campos empilhados */
+.formulario-campos {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo {
+    padding: 14px;
+    border-style: none;
+    background-color: #D9D9D9; /* cinza claro */
+    color: #111111; /* preto suave */
+    font-family: Calibri, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    border-radius: 15px;
+}
+
+.botao-enviar {
+    margin-top: 30px;
+    padding: 16px;
+    border-style: none;
+    border-radius: 15px;
+    background-color: #D71920; /* vermelho */
+    color: #FFFFFF; /* branco */
+    font-family: Calibri, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+}
+
+/* ----- Promoções ----- */
+.promo-topo {
+    padding-top: 30px;
+}
+
+.promo-subtitulo {
+    margin: 10px 0 30px 0;
+}
+
+.ofertas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    background-color: #D9D9D9; /* cinza claro */
+}
+
+/* Celular: 1 oferta por linha */
+.oferta {
+    flex: 0 0 100%;
+}
+
+.chamada-final {
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: #D9D9D9; /* cinza claro */
+    font-size: 20px;
+    text-align: center;
+}
+
+/* ===== PÁGINAS INTERNAS: a partir de 768px ===== */
+@media (min-width: 768px) {
+
+    .servico {
+        flex-basis: calc(50% - 10px);
+    }
+
+    .sobre-topo {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .sobre-foto {
+        width: 50%;
+    }
+
+    .sobre-texto {
+        width: 45%;
+    }
+
+    .item {
+        flex-basis: calc(50% - 10px);
+    }
+
+    .avaliacoes-topo {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .avaliacoes-texto {
+        width: 45%;
+    }
+
+    .avaliacoes-foto {
+        width: 45%;
+    }
+
+    .avaliacao {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .contato {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .contato-info {
+        width: 45%;
+    }
+
+    .formulario {
+        width: 45%;
+        border-radius: 15px;
+    }
+
+    .oferta {
+        flex-basis: calc(50% - 10px);
+    }
+}
+
+/* ===== PÁGINAS INTERNAS: a partir de 1000px ===== */
+@media (min-width: 1000px) {
+
+    .servico {
+        flex-basis: calc((100% - 40px) / 3);
+    }
+
+    .item {
+        flex-basis: calc((100% - 40px) / 3);
+    }
+}
